@@ -1,0 +1,2605 @@
+git push --set-upstream origin master
+cat ~/.ssh/id_ed25519.pub
+git@github.com:g-stream/hyperx-controller.git
+git push
+git remote add origin git@github.com:g-stream/hyperx-controller.git
+ll
+cd demo_controller/
+rm a
+tar --help
+tar -h
+file a
+mv controller.tar.gz a
+file controller.tar.gz
+file controller.tar.xz
+tar cavf controller.tar.gz demo_controller
+tar cavf controller.tar.xz demo_controller
+cd ..
+cargo clean
+git commit -m "init"
+cat .gitignore
+git status
+git add .
+kubectl exec -it demo2-69dd7b5fd5-xt4j2 -- bash
+kubectl exec -it demo2 -- bash
+kubectl get pod
+kubectl apply -f k8s/demo.yaml
+kubectl delete deployment demo2
+hx k8s/demo.yaml
+kubectl exec -it demo2-5bd6766f46-st5mv -- bash
+kubectl apply -f k8s/role-binding.yaml
+hx k8s/role-binding.yaml
+kubectl apply -f k8s/role.yaml
+hx k8s/role.yaml
+kubectl get serviceaccount
+kubectl apply -f k8s/service-account.yml
+hx k8s/service-account.yml
+kubectl describe serviceaccount
+kubectl get secrets
+docker exec -it kind-control-plane bash
+kubectl exec -it demo2-65f886dfcb-m5qsd -- bash
+kubectl logs demo2-66bb84598-566mp
+kubectl describe pod demo2-66bb84598-566mp
+kubectl describe pod demo2-65f886dfcb-m5qsd
+kubectl exec -it demo2-65f886dfcb-m5qsd
+kubectl exec -it demo2-65f886dfcb-m5qsd bash
+kubectl exec demo2-65f886dfcb-m5qsd -c demo2 -- echo 'helloworld'
+kubectl exec demo2-65f886dfcb-m5qsd -c demo2 -- bash
+kubectl attach demo2-65f886dfcb-m5qsd -c demo2 -- bash
+kubectl attach demo2-65f886dfcb-m5qsd -c demo2 --bash
+kubectl attach demo2-65f886dfcb-m5qsd -c demo2
+kubectl attach demo2-65f886dfcb-m5qsd -c demo2-65f886dfcb-m5qsd
+kubectl delete deployment demo
+kubectl delete deployment alpine
+kubectl get deployment
+kubectl attach demo2-65f886dfcb-m5qsd
+kubectl attach demo2-66bb84598-566mp
+grep 'while true' -r .
+grep while -r .
+docker exec kind-control-plane crictl image ls
+just load-image
+just build-image
+just reload-image
+hx justfile
+hx dockerfile/demo.Dockerfile
+kubectl delete pod demo-5f8b48766f-snlr6
+kubectl delete pod alpine-76d495cf5-7zffb
+kubectl attach alpine-76d495cf5-7zffb
+kubectl attach demo-5f8b48766f-snlr6
+just delete-image
+docker exec kind-control-plane crictl rmi demo:0.0.1
+kind delete image demo:0.0.1
+history|grep docker |grep kind-control
+docker attach kind-control-plane
+docker ps
+kind
+kubectl attach demo-5f8b48766f-jjwnm
+kubectl delete pod demo-5f8b48766f-jjwnm
+kubectl delete pod demo
+kubectl delete demo
+kubectl rm pod demo
+kubectl pod rm demo
+docker run -it demo:0.0.1
+cp k8s/pod.yaml k8s/demo.yaml
+hx k8s/pod.yaml
+kind load docker-image demo:0.0.1
+just demo-image
+docker run -it  ubuntu:24.10
+docker pull ubuntu:24.10
+docker run -it  ubuntu:23.04
+docker run -it  ubuntu:23.0.4
+docker run -it  ubuntu
+docker run -it  demo:0.0.1
+kubectl describe pod demo
+kubectl get ns
+kubectl run demo --image=demo:0.0.1
+cat src/main.rs
+cat src/main.r
+v kube/
+git clone https://github.com/kube-rs/kube.git
+just build
+cargo build
+hx Cargo.toml
+hx src/main.rs
+echo '' > src/main.rs
+cat src/main.rs > src/bin/actix.rs
+hx src/controller.rs
+hx src/lib.rs
+cd project/demo_controller/
+v controller-rs/
+du -h demo_controller/
+tree demo_controller/
+cd project/
+mv k8s_demo/demo_controller/ project/
+cd ../..
+cd k8s_demo/demo_controller/
+docker attach 7ea29c0c44370e53edbbd1a7abc45647fd79e2012287ec3abbc942b4f67b4197
+docker run -d -p 8888:8080 demo:0.0.1
+docker run -it -p 8888:8080 demo:0.0.1
+docker run -it -p 8888:8080 demo:0.0.1 bash
+docker run -it -p 8888:8080 ubuntu:23.04
+docker run -it --rm -d -p 8888:8080 demo:0.0.1
+docker run -it --rm -p 8888:8080 demo:0.0.1
+target/debug/demo_controller
+docker attach 73fcf9ebd30e
+docker attach demo:0.0.1
+docker attach demo
+ps aux |grep nginx
+docker run -it --rm demo:0.0.1
+docker run -it --rm demo
+docker image rm ae6efba519f7
+docker image ls
+cd ../../k8s_demo/demo_controller/
+cd slint_demo/
+kubectl version
+kubectl -h
+kubectl -v
+kubectl --version
+clear
+docker attach ubuntu
+sh run.sh
+hx run.sh
+./run.sh
+docker build -f dockerfile/demo.Dockerfile -t demo .
+docker build -f dockerfile/demo.Dockerfile
+docker build --help
+docker run -it --rm -d -v (pwd):/mnt -w /mnt --name ubuntu ubuntu:23.04
+docker attach f6c75cf6ba4254e375baef6cb000732e70622452e6b2f011e69ef3bd8bf0964a
+docker run -it --rm -d -v (pwd):/mnt -w /mnt ubuntu:23.04
+docker run -it --rm -v (pwd):/mnt -w /mnt ubuntu:23.04
+cat /etc/docker/daemon.json
+docker pull ubuntu:23.04
+docker run -it --rm -v (pwd):/mnt -w /mnt ubuntu
+docker run -it --rm -v (pwd):/mnt -w /mnt alpine:3.11
+docker run -it --rm -v (pwd):/mnt -w /mnt alpine:3.11 bash
+docker run -it --rm -v (pwd):/mnt -w /mnt apline:3.11 bash
+docker run --help
+docker exec -it apline:3.11 bash
+tree
+cp ../pod.yaml k8s/
+mkdir dockerfile
+mkdir k8s
+..
+cargo run --bin demo
+cargo build --bin demo
+hx src/bin/demo.rs
+mkdir src/bin
+rustup update
+pwd
+:q
+docker image  rm 2f21f6e6fe03
+docker image  rm 65ae7a6f3544
+docker image  rm 74cc54e27dc4
+docker image rm redis
+docker pull  redis:6.3 --verbose
+docker pull  redis:6.2
+docker search nginx
+docker search ubuntu
+cat Dockerfile
+cd controller-rs/
+cargo init demo_controller
+kubectl attach alpine
+kubectl ls
+kubectl apply -f pod.yaml
+hx pod.yaml
+kind load docker-image alpine:3.11
+docker pull alpine:3.11
+docker pull alipine
+cat pod.yaml
+cd k8s_demo/
+mkdir k8s_demo
+kind load docker-image ubuntu ubuntu
+kubectl cluster-info --context kind-kind
+history|grep docker|less
+history|grep docker
+kind load docker-image ubuntu
+docker image rm 06b014c8786f
+docker pull ubuntu
+kind load docker-image nginx
+which kind
+ssh leo@192.168.1.99
+ps aux |grep k3
+pm -Syu
+v
+just run
+just
+fish_add_path /home/leo/.cargo/bin/
+~/.cargo/bin/just
+which cargo
+htop
+cargo install just
+cd version-rs/
+bash
+echo "\
+a
+b
+c
+"
+hx
+cd ll
+git pull
+cd fish-shell/
+shutdown -t now
+git clone https://github.com/kube-rs/controller-rs.git
+git clone https://github.com/kube-rs/version-rs.git
+cat /etc/mkinitcpio.conf.d/archiso.conf
+cat /proc/self/cgroup
+cd test
+sudo rm -rf test
+sudo mkdir test
+mkdir test
+cd /sys/fs/cgroup/
+ll /sys/fs
+v test.sh
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs|tee test.sh
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs
+docker exec -it e4c6e60ace95 /bin/bash
+docker exec -it e747eb75f4c6 /bin/bash
+docker exec -it redis /bin/bash
+docker exec -it redis
+docker run -d redis
+docker run -d -p 80:80 nginx
+docker kill e11144930a73
+docker image rm bd69beeab47e
+docker image rm 'vyos/vyos-build'
+docker image rm 'vyos-build'
+docker image rm vyos
+docker image rm vyos-build
+docker image rm vyos/vyos-build
+docker image rm ubuntu
+docker image
+kind get nodes
+kind get clusters
+kind load docker-image redis
+docker pull redis
+kubectl cluster-info --context kind-kind2
+kind load docker-image hello-world
+ps aux |grep kind
+
+kubectl cluster-info --context kind-kind
+kubectl cluster-info
+pm -S kubectl
+kind create cluster
+docker pull hello-world
+sudo systemctl restart docker
+sudo systemctl daemon-reload
+sudo nvim /etc/docker/daemon.json
+docker pull arch
+docker image pull kind
+docker image search kkind
+docker search kind
+docker image search
+docker -h
+docker stats
+docker status
+docker search
+docker
+sudo systemctl status docker
+docker pull kindest/node:v1.33.1@sha256:050072256b9a903bd914c0b2866828150cb229cea0efe5892e2b644d5dd3b34f
+docker pull xc16s9iy.mirror.aliyuncs.com/kindest/node:v1.33.1@sha256:050072256b9a903bd914c0b2866828150cb229cea0efe5892e2b644d5dd3b34f
+sudo docker login --username=j_yinly crpi-j0yadgavjm1d5zib.cn-hangzhou.personal.cr.aliyuncs.com
+nvim
+vim
+sudo -e vim
+sudo nano
+sudo vi
+sudo vim
+sudo -i nano /etc/docker/daemon.json
+sudo -i v /etc/docker/daemon.json
+sudo vi /etc/docker/daemon.json
+sudo vim /etc/docker/daemon.json
+sudo v /etc/docker/daemon.json
+kind add cluster
+fish_add_path (pwd)
+/home/leo/go/bin/
+go env GOPATH
+go install sigs.k8s.io/kind@v0.29.0
+pm -S go
+curl -Lo ./kind https://kind.sigs.k8s.io/dl/v0.29.0/kind-linux-amd64
+curl -Lo ./kind https://kind.sigs.k8s.io/dl/v0.29.0/kind-linux-arm64
+# For AMD64 / x86_64
+[ $(uname -m) = x86_64 ] && curl -Lo ./kind https://kind.sigs.k8s.io/dl/v0.29.0/kind-linux-amd64
+# For ARM64
+[ $(uname -m) = aarch64 ] && curl -Lo ./kind https://kind.sigs.k8s.io/dl/v0.29.0/kind-linux-arm64
+chmod +x ./kind
+sudo mv ./kind /usr/local/bin/kind
+pm -S kind
+systemctl status docker
+systemctl start docker
+dockerd
+pm -S docker
+v redis-operator/
+Hyprland
+git clone https://github.com/spotahome/redis-operator.git
+reboot
+hx ~/.config/hypr/hyprland.conf
+brightnessctl set 100%
+brightnessctl set 50%
+brightnessctl 50%
+brightnessctl -h
+brightnessctl
+pm -S bc brightnessctl dunst
+history
+ps aux |grep pm
+ps aux|grep pm
+pm -Syu linux-firmware
+ps aux|grep pacman
+pm -Syu linux-firmware -f
+ps -aux
+ps -ef
+echo a\nb\nc | sed 1d
+sudo pacman -Rdd linux-firmware
+sudo pacman -Rdd linux-firmware-nvidia
+pacman -Rdd linux-firmware
+cargo build --release
+cd project/helix/
+which hx
+fzf -f 'query'
+find . -type f
+fzf
+hx /tmp/a.fish
+fzf --fish |tee /tmp/a.fish
+fzf --fish
+fzf --bash
+find / -name stdout.log 2> /dev/null
+find / -name stdout.log
+which this
+sudo cat /proc/4/environ
+cat /proc/4/environ
+cd /logs
+echo a\nb\nc | fzf
+echo a \n b
+sudo shutdown -t now
+sudo reboot
+ssh-copy-id leo@192.168.1.99
+hx ~/.ssh/known_hosts
+history|grep west
+west boards
+pip install west
+pip
+source ./.venv/bin/activate.fish
+python -m venv ./.venv
+cd zephyrproject/zephyr/
+ll -al|grep venv
+which pip
+which python
+cd zephyr/
+history|grep west -C 2
+west
+cd zephyrproject/
+source ./zephyrproject/.venv/bin/activate.fish
+cd ~
+history|grep source
+ll -al
+v ~/.config/hypr/hyprland.conf
+fcitx5
+pm -S fcitx5-configtool
+pm -S fcitx5 fcitx5-chinese-addons fcitx5-rime
+pm -Rsn electron30
+pm -Rsn electron29
+pm -Rsn electron
+pacman -Rsn electron
+pm -Syu --debug
+pacman -Syu --debug
+pm -Si electron30
+pm -Si electron29
+pm -Rsn code
+pm -S code
+pm -S partitionmanager
+pm -R code
+pm -d code
+pm -r code
+ll ./.venv/bin/
+ll ./.venv
+west build -b stm32_meter  .
+which west
+ls -al
+source ./bin/activate.fish
+find . -name stm32_meter
+tree|grep stm32_meter
+cd project/embed/zephyr/
+code
+cd project/embed/
+tree|grep gcc
+tree|grep gccc
+cd ~/zephyrproject/
+history|grep zeph
+cat ~/doc/stm32.org
+cd embed/
+cd cmake-3.31.4-tutorial-source/
+unzip ~/Downloads/cmake-3.31.4-tutorial-source.zip
+cd ~/project/
+sync
+sudo umount /dev/sdb2
+sudo nvim /etc/passwd
+cd /mnt
+sudo mount /dev/sdb2 /mnt
+sudo umount /dev/sdb1
+sudo nvim /etc/shadow
+sudo nano /etc/passwd
+sudo v /etc/passwd
+sudo vim /etc/passwd
+find . -name passwd
+tree|grep passwd
+mount /dev/sdb2 /mnt
+lsblk
+sudo dmesg -T
+dmesg -T
+ll /dev|grep m
+ll /dev|grep sd
+ll /dev
+lspci|grep -i usb
+lsusb
+cat user_password.list
+cd ubuntu-20.04.6-minimal-armhf-2023-08-22/
+cd pi
+sudo minicom -b 115200 -D /dev/ttyUSB0
+ll /dev|grep USB
+ll /dev|grep tty
+ll /dev|grep ttyU
+dmesg -t
+dmesg -w
+minicom -s
+cd ../fish-shell/
+tree src
+cd duckdb/
+git clone git@gitee.com:favorerwh/duckdb.git
+meilisearch
+pm -S meilisearch
+pushd project/fish-shell/
+popd
+pushd project/embed/
+pushd project/
+sudo journalctl -o short-precise -k -b -1
+journalctl -o short-precise -k -b -1
+dmesg -b -1
+dmesg -b 0
+sudo sysctl -w kernel.dmesg_restrict=0
+sudo dmesg -B
+sudo dmesg -b
+sudo dmesg -V
+sudo dmesg -v
+sudo dmesg -h
+cd fish-shell
+sudo hx /etc/systemd/logind.conf
+sudo v /etc/systemd/logind.conf
+sudo vim /etc/systemd/logind.conf
+git clone git@gitee.com:mirrors/rust.git
+git clone https://github.com/rust-lang/rust
+cargo run
+cargo new slint_demo
+lspci|grep -i wifi
+lspci|grep -i RT
+lspci|grep -i broadcom
+lspci|grep -i wireless
+lspci|grep Med
+lspci|grep wifi
+lspci
+lwconfig
+screenfetch
+pm -S clippy
+pm -S rustclippy
+pm -S rust-clippy
+hx --health|grep rust
+hx --health
+pm -S rustfmt
+pm -S lldb
+pm -S lldb-dap
+pm -S rust-analyzer
+rustup install rust-analyzer
+rustup
+cargo install rust-analyzer
+rustc
+hx --health|grep theme
+sudo cp target/release/hx /usr/local/bin
+cp target/release/hx /usr/local/bin
+echo $PATH
+cd runtime/
+cd helix/
+v ~/.config/fish/config.fish
+v ~/.local/share/omf/init.fish
+echo $OMF_PATH
+v ~/.config/fish/conf.d/omf.fish
+target/release/hx
+btop
+cargo install --path helix-term --locked
+cargo install
+cd helix
+git clone https://github.com/helix-editor/helix
+cd helix
+curl -sL -O https://get.helix.ml/install.sh && bash install.sh
+dmidecode
+lspci -DPPnn
+lshw -businfo -numeric
+sudo systemctl suspend
+cargo install helix
+cargo add helix
+cargo install heli
+helix
+pm -S helix
+git clone https://github.com/smol-rs/smol.git
+wget https://github.com/duckdb/duckdb/releases/download/v1.1.3/duckdb_cli-linux-amd64.zip && unzip duckdb_cli-linux-amd64.zip && ./duckdb
+pm -S duckdb
+pm -Ss duckdb
+ps aux|grep dm
+ps aux|grep db
+sudo dmesg
+dmesg
+sudo cat /var/log/journal/7a39c588de1e41df96ca1070a97056af/system.journal
+cat /var/log/journal/7a39c588de1e41df96ca1070a97056af/system.journal
+cat /var/log/lastlog
+git clone https://github.com/helix-editor/helix
+
+pm -Sy archlinux-keyring
+cd project/datafusion
+sudo
+ssh root@192.168.1.99
+ssh admin@192.168.1.99
+tree|grep pdf
+cd project/fish-shell/
+sudo cat /dev/sda2
+cat /dev/sda2
+df -h
+sudo resize2fs /dev/sda2
+resize2fs /dev/sda2
+cat /etc/fstab
+du -h
+sudo parted
+cat /etc/stab
+cat /proc/partitions
+parted
+sudo pacman -Qqtd
+pm -R partitionmanager
+partitionmanager
+sudo partitionmanager
+pm -Ss partition
+pm -Ss part
+pm -Ss partion
+sudo pacman -R gparted
+pacman -R gparted
+sudo pacman -Qqtd gparted
+gparted
+pacman -Qqtd gparted
+sudo gparted
+pm -S gparted
+nmcli device wifi connect iPhone password 12345678
+v ~/.config/hypr/hyprpaper.conf
+hyprpaper --help
+hyprpaper -h
+hyprpaper
+pkill hyprpaper
+ps aux |grep hyprpaper
+hyprctl hyprpaper wallpaper "eDP-1,~/.config/hypr/wallpaper/mountain.jpg"
+Hyprlang
+hyprland
+cat ~/.config/hypr/hyprland.conf
+hyprpaper --config ~/.config/hypr/wallpaper/dogs.jpg
+hyprpaper --deamonize
+hyprpaper --deamonize -vv
+dbeaver
+v ~/.SpaceVim.d/init.toml
+cat (functions -D fg)
+functions -D fg
+functions -D functions
+cat (functions -D functions)
+cat (functions -D v)
+functions -D v |xargs  cat
+functions -D v |xargs  cat '$'
+functions -D v |xargs  cat %
+functions -D v |xargs -i{} cat {}
+functions -D v |xargs cat {}
+functions -D v
+fish_git_prompt
+fish_greeting
+functions
+which v
+nmcli device wifi connect 'zzc' password 'zzcaxxx123@:'
+nmcli device wifi list
+nmcli device list
+1
+nmcli device wifi connect 'vivo X90 Pro' password dsm123456
+man nmcli-examples
+nmcli connection show
+nmcli
+nmcli device wifi connect vivopro90 password dsm123456
+ssh leo@192.168.1.9
+v ./.ssh/known_hosts
+ssh root@192.168.1.100
+ip a
+cat ./.ssh/id_ed25519.pub
+ssh-copy-id leo@192.168.1.9
+cat ./.ssh/known_hosts
+ssh root@192.168.1.9
+sudo -s -u root
+cd /etc/sudoers.d/
+sudo grep leo -r /etc/|grep sudo
+grep leo -r /etc/|grep sudo
+grep leo -r /etc/
+cat /etc/sudo.conf|grep leo
+cat /etc/sudo.conf
+ssh root@192.168.1.3
+cd datafusion
+root
+nmcli device wifi connect HUAWEI password zzcaxxx123@:
+sudo dmesg -w
+cargo add lru
+cd rust_tutorial/
+cd proj
+git clone https://github.com/facebook/rocksdb.git
+cd datafusion-table-providers/
+ps aux |grep cargo
+rustup default stable
+cargo --version
+pm -S rust cargo
+pm -S rustup
+git clone https://github.com/datafusion-contrib/datafusion-table-providers.git
+cd ../pro
+target/release/rust_tutorial
+ll target/release/rust_tutorial
+ll target
+find . -name main2
+cargo run main2
+cat src/main.rs > src/main2.rs
+v src/main2.rs
+cargo init rust_tutorial
+cargo
+cargo initrust_tutorial
+cargo create rust_tutorial
+viu img/PINOUT.jpg
+cd ../ch347-hs-usb-bridge-main/
+cd ch347-py/
+cd datafusion/
+du -d 1
+cd linux/
+sudo rm -rf vyos-build
+rm -rf vyos-build
+du -h -d 1
+cd .cache/
+rebooot
+sudo nvim /boot/grub/grub.cfg
+sudo vim /boot/grub/grub.cfg
+sudo grub-mkconfig -o /boot/grub/grub.cfg
+sudo grub-mkconfig -o /boot/grub/grub/cfg
+cat /boot/grub/grub.cfg
+pm -S os-prober
+git clone https://github.com/apache/datafusion.git
+v Cargo.toml
+v src/main.rs
+cd guessing_game/
+cargo new guessing_game
+./main
+rustc src/main.rs
+rustc main.rs
+cd hello
+cargo new hello
+cd demo
+cd ~/project/demo
+ps aux|grep firefox
+pkill firefox
+ps aux|grep java
+make && st-flash write main.bin 0x8000000
+v main.c
+make
+python
+zathura ~/Downloads/Beginning-STM32.pdf
+cd ~/project/embed/
+zathura ~/Downloads/dm00161366-stm32-inapplication-programming-iap-using-the-usart-stmicroelectronics.pdf
+rcc_per
+cd ~/demo/stm32_demo/libopencm3project/mag/
+cat ../digital/main.c.bak2
+cd libopencm3project/mag/
+cd ../../
+cd ../../../../
+cd ./examples/stm32/f3/stm32f3-discovery/i2c/
+cd ./examples/stm32/f3/stm32f3-discovery/i2c/i2c.c
+grep I2C -R .
+v ./examples/stm32/f3/stm32f3-discovery/i2c/i2c.c
+grep I2C1 -R .
+cd libopencm3-examples/
+st-flash write main.bin 0x8000000
+iapflash main.bin /dev/ttyUSB0
+sudo stm32flash -w main.bin -v -g 0x8000000 /dev/ttyUSB0
+viu ~/project/embed/STM32-Blue-Pill/Images/The-Generic-STM32F103-Pinout-Diagram.jpg
+make clean
+mv main.c.bak2 main.c
+cat main.c.bak2
+cd mag
+cp -r digital mag
+funcsave iapflash
+function iapflash
+sudo stm32flash -v -g 0x8000000 -b 1500000 -w $argv
+end
+sudo stm32flash -w main.bin -v -g 0x8000000 -b 1500000 /dev/ttyUSB0
+sudo stm32flash -w main.bin -v -g 0x8000000 -b 115200 /dev/ttyUSB0
+sudo stm32flash -R /dev/ttyUSB0
+sudo stm32flash -R
+stm32flash
+cat /dev/ttyUSB0
+stm32flash -w main.bin -v -g 0x8000000 /dev/ttyUSB0
+cd ~/demo/stm32_demo/libopencm3project/digital/
+history|grep bin|grep zeph
+history|grep bin
+history|grep zephyr.bin
+cat README.md
+sudo make install
+cd stm32flash/
+git clone git@gitee.com:ruanjg/stm32flash.git
+rm stm32flash -rf
+rm stm32flash
+pm -Ss stm32
+pm -S stm32
+pm -S stm32flash
+make install
+cat Makefile
+git clone https://github.com/ARMinARM/stm32flash.git
+python ./i2c_devices/mpu6050/mpu6050.py
+v ./i2c_devices/mpu6050/mpu6050.py
+viu ../ch347-hs-usb-bridge-main/img/PINOUT.jpg
+viu ../ch347-hs-usb-bridge-main/img/实物图.jpg
+viu ../ch347-hs-usb-bridge-main/img/SMT2306162343_T.png
+viu ../ch347-hs-usb-bridge-main/img/SMT2306162343_B.png
+cd ch347/
+git clone https://github.com/pengwon/ch347-py.git
+sudo minicom -b 115200 -D /dev/ttyusb0
+sudo ip link set wlp2s0 up
+ping 192.168.1.88
+sudo ip link set wlp2s0 down
+ping baidu.com
+ping 192.168.1.3
+sudo ip address add dev enp3s0f0 192.168.1.89/24
+sudo ip link dev wlp2s0 down
+sudo ip link wlp2s0 down
+ping 192.168.1.1
+ip address add dev enp3s0f0 192.168.1.89/24
+ip address add enp3s0f0 192.168.1.89/24
+ip -a
+ifconfig
+ssh admin@192.168.1.3
+ping 192.168.1.5
+ssh root@192.168.1.6
+ssh root@192.168.1.5
+sudo hwclock --hctosys
+sudo minicom -b 115200 -D /dev/ttyACM0
+sudo minicom -b 115200 -D /dev/ttyACM1
+viu PINOUT.jpg
+cd img/
+cd ch347-hs-usb-bridge-main/
+unzip ~/Downloads/ch347-hs-usb-bridge-main.zip
+git clone https://github.com/pengwon/ch347-hs-usb-bridge.git
+pm -Ss ch347
+pm -S python-ch347
+pm -S python-ch347-py
+pip install ch347-py
+pm -S ch347-py
+jj
+sudo dmesg -
+sudo minicom -b 15000000 -D /dev/ttyUSB0
+sudo minicom -b 15000000 -D /dev/ttyACM0
+history|grep env
+git diff
+openocd -c "gdb_port 5000" -f  ./oocd.cfg
+ls /dev
+v log
+openocd -f ./oocd.cfg -c  "program main.bin 0x8000000 verify reset exit"
+openocd -f ./oocd.cfg -c  "init"
+pkill openocd
+make && make openocd-flash
+openocd -f ./oocd.cfg -c  "init program main.bin 0x8000000 verify reset exit"
+openocd -f ./oocd.cfg -c  "init &&program main.bin 0x8000000 verify reset exit"
+openocd -f ./oocd.cfg -c "init" -c "program main.bin 0x8000000 verify reset exit"
+openocd -f ./oocd.cfg -c "program main.bin 0x8000000 verify reset exit"
+v Makefile
+openocd -f ./oocd.cfg -c "init" -c "halt" -c "flash wirte_image erase  main.bin 0x8000000" -c "reset"
+openocd --c
+openocd -c
+man openocd
+openocd help
+openocd -f ./oocd.cfg -c "halt" -c "flash wirte_image erase  main.bin 0x8000000" -c "reset"
+openocd -f ./oocd.cfg -c "program main.bin verify reset exit"
+cat oocd.cfg
+telnet localhost 4444
+openocd -c "gdb_port 5000" -f  ./oocd.cfg&
+mv main.c.bak main.c
+mv main.c main.c.bak2
+v main.c.bak
+ll /dev|grep ACM
+ll /dev|grep usb
+git commit -m "gy91 tmp"
+v doc/MPU9250/STM32F401/
+v doc/MPU9250/STM32F401/MPU9250.h
+cd ~/demo/stm32_demo/libopencm3project/meter/
+make && st-flash write meter.bin 0x8000000
+v meter.c
+arm-none-eabi-gdb meter.elf
+openocd -c "gdb_port 5000" -f  ~/demo/stm32_demo/libopencm3project/meter/oocd.cfg&
+openocd -c "gdb_port 5000" -f  ~/demo/stm32_demo/libopencm3project/meter/oocd.cfg
+cd ../libopencm3project/meter/
+git diff meter.c
+grep wait -r .
+grep delay -r .
+cd ./examples/stm32/f1
+grep delay -r .|grep f1
+cd ../libopencm3-examples/
+zathura ~/project/embed/STM32-Blue-Pill/PDF/The-Generic-STM32F103-Pinout-Diagram.pdf
+zathura project/embed/STM32-Blue-Pill/PDF/The-Generic-STM32F103-Pinout-Diagram.pdf
+viu project/embed/STM32-Blue-Pill/PDF/The-Generic-STM32F103-Pinout-Diagram.pdf
+kill openocd
+v gy91.h
+openocd -c "gdb_port 5000" -f  oocd.cfg&
+v meter.
+find /dev/ -name by-id
+tree /dev/|grep by-id
+tree /dev/|grep by_id
+history|grep serial
+cat /dev/
+ctags -R .
+make|less
+rm gy91.c
+mv gy91.c
+v doc/MPU9250/STM32F401/MPU9250.c
+touch gy91.c
+touch gy91.h
+zathura PDF/The-Generic-STM32F103-Pinout-Diagram.pdf
+cd ~/project/embed/STM32-Blue-Pill/
+zathura RM-MPU-9250A-00-v1.6.pdf
+zathura MPU-9255-Register-Map.pdf
+zathura ak8963c-datasheet.pdf
+l
+cd Datasheet/
+viu MPU9255.jpg
+viu GY91.jpg
+v GY91.jpg
+viu BMP280.jpg
+cd Images/
+cd /home/leo/demo/stm32_demo/libopencm3project/meter/doc/GY91-MPU9250-BMP280/
+git clone https://github.com/ricardozago/GY91-MPU9250-BMP280.git
+cd doc
+cd meter/
+mv gc9a01-tft MPU9250 doc
+mkdir doc
+ll MPU9250/
+ll gc9a01-tft/
+git clone https://github.com/kriswiner/MPU9250.git
+cp ../oled/oocd.cfg.guochan oocd.cfg
+mv oocd.cfg oocd.cfg.daplink
+git commit -m "digital"
+mv TM1637.PDF digital/
+mv ~/Downloads/TM1637.PDF .
+kill -9 79327
+ps aux |grep  openocd
+arm-none-eabi-gdb ./main.elf
+cd ~/demo/stm32_demo/libopencm3/
+ps aux |grep vim
+sudo systemctl start keyd
+history|grep key
+keyd monitor
+ps aux |grep keyd
+history|grep ^k
+history|grep k
+kbdinfo
+ps aux |grep k
+v common/i2c_common_vq
+cd f1/
+cd stm32/
+cd lib
+cd demo/stm32_demo/libopencm3
+cd digital/
+cd libopencm3project/
+cd demo/stm32_demo/libopencm3project/digital/
+mv hyprland/ graphic/
+mv STM32-Blue-Pill/ embed/
+mv llama.cpp/ sglang/ model/ transformers/ vllm/ ai
+mkdir ai
+mv CasaOS disruptor dnsguide mosn spring-boot cloud/
+mv glfw/ graphic/
+mkdir cloud
+mv meilisearch/ search/
+mkdir search
+ll embed/
+mv zephyr amlogic-s9xxx-armbian linux pi rkdeveloptool rt-thread stlink u-boot vyos-build embed
+mkdir embed
+ll graphic/
+mv vulkan_tutorial graphic/
+mv Vulkan graphic/
+mkdir graphic
+rm -rf vert*
+zephyr/
+rm starter.zip
+w3m www.bing.com
+w3m
+pm -S w3m
+viu The-Generic-STM32F103-Pinout-Diagram.jpg
+viu ST-link管脚连接.jpg
+viu stm32-handbook-pic.jpg
+viu STM32F103C8T6_Blue_Pill-1.jpg
+viu STM32F103C8T6_Blue_Pill-0.jpg
+pm -S viu
+gdk-pixbuf-thumbnailer STM32F103C8T6_Blue_Pill-0.jpg
+gdk-pixbuf-thumbnailer
+pm -S gthumb
+zathura STM32F103C8T6_Blue_Pill-0.jpg
+cd STM32-Blue-Pill/
+hyprctl monitors
+v stts75.c
+cd ./examples/stm32/f1/other/i2c_stts75_sensor
+cat main.c.bak
+cp main.c.bak main.c
+git commit -m 'digital init'
+mv main.c main.c.bak
+cat ../meter/meter.c|grep delay -A 10
+cat ../meter/meter.c|grep delay -
+cat ../meter/meter.bin
+zathura STM32F103x8、STM32F103xB数据手册\ .pdf
+cd PDF
+find . -name i2c_stts75_sensor
+tree |grep i2c
+tree |grep iic
+cd demo/stm32_demo/libopencm3-examples/
+v /tmp/i2c.c
+fg
+cd ./examples/stm32/f1/other/i2c_stts75_sensor/
+cd libopencm3project/digital/
+cat ./examples/stm32/f1/other/i2c_stts75_sensor/i2c_stts75_sensor.c > /tmp/i2c.c
+cat ./examples/stm32/f1/other/i2c_stts75_sensor/i2c_stts75_sensor.c
+find . -name i2c_stts75_sensor.c
+find . -name i2cdemo.c
+find . -name i2c.c
+tree|grep i2c
+tree|grep iic
+cd stm32_demo/
+cp ../oled/spi.c ./main.c
+rm pic.h
+rm meter*
+rm lcd*
+rm -rf gc9a01-tft/
+cp -r meter/ digital
+cd demo/stm32_demo/libopencm3project/meter/
+bg
+zathura STM32参考手册.pdf
+pm -S zathura-pdf-mupdf
+calibre
+fzf | zathura
+cd PDF/
+git clone https://github.com/siyouluo/STM32-Blue-Pill.git
+zathura 'Beginning STM32 (excerpt).pdf'
+cd ./project/rt-thread/bsp/stm32/stm32f103-blue-pill/documents/
+find . -name 'Beginning STM32 (excerpt).pdf'
+zathura samsung.png
+cd Downloads/
+ll /etc/udev/rules.d/
+sudo cp 50-cmsis-dap.rules /etc/udev/rules.d/
+v 50-cmsis-dap.rules
+cat /dev/usb/hiddev0
+pm -S zathura
+git commit -m "meter lcd ok"
+v lcd.h
+make && st-flash write oled.bin 0x8000000
+git commit -m "random screen"
+sudo minicom -b 9600 -D /dev/ttyUSB0
+v lcd.c
+cd ../meter/
+cd demo/stm32_demo/libopencm3project/oled/
+grep LINKER_ORPHAN_SECTION_ERROR -r .
+v zephyr/Kconfig.zephyr
+v zephyr/Kconfig
+v spi.c
+ldblk
+sudo umount /mnt
+sudo mount /dev/sdb1 /mnt
+sudo dd if=./Orangepipc_2.0.8_debian_buster_server_linux5.4.65.img of=/dev/sdc bs=1M
+dd if=./Orangepipc_2.0.8_debian_buster_server_linux5.4.65.img of=/dev/sdc bs=1M
+man dd
+git log
+st-flash write oled.bin 0x8000000
+git checkout -b "ssd1306"
+git commit -m "tag: before ssd1306 test"
+git add ../tags
+git add ../meter/*
+git add ../*
+git add meter/*
+git add meter*
+git add spi.c
+git branch
+west build -b stm32_min_dev  .
+rm -rf build
+v ../../../boards/others/stm32_min_dev/stm32_min_dev.dts
+cd samples/basic/blinky
+west boards|grep meter
+mv stm32_min_dev/ stm32_meter
+v board.yml
+v doc/index.rst
+grep stm32_min_dev -r .
+cd stm32_min_dev
+cd st
+cd boards/
+cd ../st
+cd ../../boards/
+west boards|grep stm32_min
+mv stm32_mini_dev/ stm32_min_dev
+grep stm32_mini_dev -r .
+cat board.yml
+cd ../stm32_mini_dev/
+grep stm32f103_mini -r .
+cd ../stm32f103_mini/
+cd stm32_mini_dev/
+cd ../../../boards/
+west boards|grep stm32_mini
+mv ./boards/st/stm32_mini_dev ../../../boards/st/stm32_mini_dev
+west build -b stm32f103_mini .|grep stm32f103
+west build -b stm32f103_mini .
+west build -b stm32f103_mini .|grep stm32f103_mini
+west clean
+west boards|grep blue
+west build -b stm32_mini_dev -- -DBOARD_ROOT=./boards
+west build -b stm32_mini_dev -- -DBOARD_ROOT=.
+west build -b stm32_mini_dev .
+west build -b stm32_mini_dev -DBOARD_ROOT=. .
+west build -b stm32_mini_dev -DBOARD_ROOT=.
+mv stm32_mini_dev/ boards/st/
+mv ../../../stm32_mini_dev/ ./
+mkdir boards/st
+mkdir boards
+ll stm32_mini_dev
+west build -b stm32_mini_dev -DBOARD_ROOT=./stm32_mini_dev/ samples/basic/blinky
+west build -b stm32_mini_dev -DBOARD_ROOT=./stm32_mini_dev/
+mv boards/st/stm32_mini_dev/ ./stm32_mini_dev
+v boards/st/stm32f103_mini/stm32f103_mini.dts
+v samples/basic/blinky/src/main.c
+west build -p always -b stm32f103_mini samples/basic/blinky
+cd ../../../
+/home/leo/zephyrproject/zephyr/boards/st/stm32_mini_dev
+west build -p always -b stm32_mini_dev -DDTS_ROOT=/home/leo/zephyrproject/zephyr/boards/st/stm32_mini_dev/stm32_min_dev.dts samples/basic/blinky
+ll /home/leo/zephyrproject/zephyr/boards/st/stm32_mini_dev
+west build -p always -b stm32_mini_dev -DDTS_ROOT=/home/leo/zephyrproject/zephyr/boards/st/stm32_mini_dev samples/basic/blinky
+west build -b stm32_mini_dev -DBOARD_ROOT=/home/leo/zephyrproject/zephyr/boards/st/stm32_mini_dev
+west build -b stm32_mini_dev -DBOARD_ROOT=stm32_mini_dev/
+west build -b stm32_mini_dev -DBOARD_ROOT=./
+cd boards
+west build -p always -b stm32_mini_dev samples/basic/blinky
+west boards|grep stm32_mini_dev
+source ../.venv/bin/activate.fish
+cd st/stm32_mini_dev/
+west boards|grep stm32_mini_
+cp -r others/stm32_min_dev ./st/stm32_mini_dev
+grep f103c8 -r .
+west boards|grep stm32|grep mini
+west boards|grep stm32
+grep f103 -r .
+arm-none-eabi-gdb /home/leo/zephyrproject/zephyr/build/zephyr/zephyr.elf
+openocd -c "gdb_port 5000" -f  oocd.cfg
+v oocd.cfg
+cp ~/demo/stm32_demo/libopencm3project/meter/oocd.cfg ./oocd.cfg
+diff /usr/share/openocd/scripts/target/stm32f1x.cfg /usr/share/openocd/scripts/target/stm32f1xfk.cfg
+cat /usr/share/openocd/scripts/target/stm32f1x.cfg
+v ~/demo/stm32_demo/libopencm3project/meter/oocd.cfg
+kill -9 2787
+ps aux |grep openocd
+gdb /home/leo/zephyrproject/zephyr/build/zephyr/zephyr.elf
+west flash
+cd ../../..
+cd boards/st/stm32f103_mini/
+cd ~/zephyrproject/zephyr/
+v /home/leo/zephyrproject/zephyr/boards/st/stm32f103_mini/support/openocd.cfg
+cp /usr/share/openocd/scripts/target/stm32f1xfk.cfg ./sysroots/x86_64-pokysdk-linux/usr/share/openocd/scripts/target/stm32f1xfk.cfg
+history|grep stm32f1x
+cp ./sysroots/x86_64-pokysdk-linux/usr/share/openocd/scripts/target/stm32f1x.cfg ./sysroots/x86_64-pokysdk-linux/usr/share/openocd/scripts/target/stm32f1xfk.cfg
+find . -name stm32f1x.cfg
+cd zephyr-sdk-0.16.5-1/
+v ./gd/gd32vf103v_eval/support/openocd.cfg
+grep cmsis-dap -r .|grep gd
+grep cmsis-dap -r .|grep stm
+grep cmsis-dap -r .
+pm -S ninja
+west boards|grep stm32f103
+west build -p always -b st/stm32f103_mini samples/basic/blinky
+cat /etc/udev/rules.d/60-openocd.rules|grep stm
+cat /etc/udev/rules.d/60-openocd.rules|grep link
+cat /etc/udev/rules.d/60-openocd.rules|grep st
+sudo udevadm control --reload
+cat /etc/udev/rules.d/60-openocd.rules
+ll /etc/udev/rules.d
+sudo cp ~/zephyr-sdk-0.16.5-1/sysroots/x86_64-pokysdk-linux/usr/share/openocd/contrib/60-openocd.rules /etc/udev/rules.d
+pip install -r ~/zephyrproject/zephyr/scripts/requirements.txt
+west zephyr-export
+west update
+west init ~/zephyrproject
+cd ../zephyrproject/
+python -m venv ~/zephyrproject/.venv
+python --version
+which cmake
+./setup.sh
+cd ./zephyr-sdk-0.16.5-1/
+tar xvf ./zephyr-sdk-0.16.5-1_linux-x86_64.tar.xz
+sudo tar xvf ~/zephyr-sdk-0.16.5-1_linux-x86_64.tar.xz ./
+tar xvf ~/zephyr-sdk-0.16.5-1_linux-x86_64.tar.xz
+cd /usr/local/share/
+wget https://github.com/zephyrproject-rtos/sdk-ng/releases/download/v0.16.5-1/zephyr-sdk-0.16.5-1_linux-x86_64.tar.xz
+v libopencm3/mk/genlink-rules.mk
+cat libopencm3/mk/genlink-config.mk
+cat meter/Makefile
+v libopencm3/Makefile
+v rules.mk
+cat rules.mk
+cat meter/oocd.cfg
+cd ...
+cd examples/
+cd libopencm3/
+cd stm32_demo/libopencm3-examples/
+cd ../demo/
+git clone https://github.com/zephyrproject-rtos/zephyr.git
+git clone https://github.com/RT-Thread/rt-thread.git
+cd /home/leo/demo/stm32_demo/libopencm3project/meter/
+file /home/leo/demo/stm32_demo/libopencm3project/meter/meter.elf
+cd ../meter
+arm-none-eabi-gdb oled.elf
+arm-none-eabi-gdb
+cd ../oled
+arm-none-eabi-gdb awesomesauce.elf
+v lcd_init.h
+grep LCD_ShowChinese12x12 lcd*
+grep sys.h -r .
+makke
+cd oled
+cp gc9a01-tft/代码/STM32F103/* ./
+git clone git@gitee.com:meta-mcu/gc9a01-tft.git
+cd Core/
+cd Drivers/
+cd GC9A01/
+unrar x GC9A01.rar ./
+man unrar
+unrar -x GC9A01.rar ./
+unrar -x GC9A01.rar .
+unrar -x GC9A01.rar
+unrar -e GC9A01.rar
+unrar GC9A01.rar
+pm -S unrar
+unzip GC9A01.rar
+cd GC9A01-STM32/
+git clone https://github.com/offpic/GC9A01-STM32.git
+git clone https://github.com/etcd-io/etcd.git
+mv spi.c meter.c
+rm my-project.c
+rm my-project.back
+grep systick_get_value -r .
+cd libopencm3
+tree |grep tim
+tree |grep time
+v ./stm32-h103/timer/timer.c
+v ./other/timer_interrupt/timer.c
+cat timer.c|grep tim2
+cat timer.c|grep timer
+cat timer.c
+cd other/timer_interrupt/
+find . -name timer.c
+v ./stm32-h103/button/button.c
+cat ./stm32-h103/button/button.c
+find . -name button.c
+tree|grep read
+cd f1
+cd stm32
+cd .
+cd ~/demo/stm32_demo/libopencm3project/
+rm oled.*
+mv oocd.cfg.guochan oocd.cfg
+v oocd.cfg.guochan
+rm oocd.cfg
+mv oocd.cfg
+cat /usr/share/openocd/scripts/target/stm32f1xfk.cfg
+cat oocd.cfg.guochan
+diff oocd.cfg oocd.cfg.guochan
+cp -rf oled meter
+cat stm32f1x.cfg
+cat cmsis-dap.cfg
+ll|grep st
+ll|grep dap
+cd target/
+cat stlink-v2-1.cfg
+cd interface/
+cd /usr/share/openocd/scripts/
+find / -name stlink-v2.cfg 2>/dev/null
+go run .
+go mod tidy
+go mod edit -replace example.com/greetings=../greetings
+go mod edig -replace example.com/greeting=../greetings
+v hello.go
+go mod init example.com/hello
+mkdir hello
+v greeting.go
+go mod init example.com/greetings
+cd greeting/
+mkdir greeting
+cat go.mod
+go get rsc.io/quote/v4
+go env -w GOPROXY=https://mirrors.aliyun.com/goproxy/,direct
+go help
+go rum .
+go run
+go mod init demo/hello
+cd go_demo/
+mkdir go_demo
+pm -S golang
+ssh root@192.168.1.55
+cd mosn
+git reset --hard
+make flash
+rm oled.elf
+make && make st-flash
+git add *
+cd project/CasaOS/
+git clone https://github.com/mosn/mosn.git
+git clone https://github.com/IceWhaleTech/CasaOS.git
+make st-flash
+st-flash write awesomesauce.bin 0x8000000
+cd oled/
+stlink-gui
+git tag
+git tag list
+git tag init
+git commit -m 'init'
+git config --global user.name "leo"
+git config --global user.email "yl.chen@yandex.com"
+v .gitignore
+git remote -v
+ll |grep ch
+ll|grep ch340
+cd usb/serial/
+cd drivers/
+cd kernel
+cd 6.8.9-arch1-1/
+cd /lib/modules
+ll /dev/|grep tty
+ll /dev/|grep 0001
+ll /dev/|grep ttyU
+ll /dev/|grep ttyS
+rm CH340_drivers-Linux-Mac-Windows/ -rf
+mkdir /lib/modules/6.8.7-arch1-1/build
+cd CH341SER_LINUX/
+unzip CH341SER_LINUX.ZIP
+cd CH340_drivers-Linux-Mac-Windows/
+git clone https://github.com/DecaturMakers/CH340_drivers-Linux-Mac-Windows.git
+rm CH341SER_LINUX_ZIP.html
+wget http://www.wch.cn/download/CH341SER_LINUX_ZIP.html
+pm -Ss CH340
+pm -Ss ch340
+sudo cp /usr/lib/udev/rules.d/90-brltty-device.rules /etc/udev/rules.d/90-brltty-device.rules
+sudo dmesg |grep -i serial
+sudo dmesg |grep tty
+pm -s lsusb
+pm -Ss lsusb
+pm -S lsusb
+history|grep mini
+ll /dev/tty
+man dmesg
+ll /dev|grep ttyUSB
+st-flash write oled.bin
+history|grep flash
+rm /home/leo/.cache/SpaceVim/swap//%home%leo%demo%stm32_demo\%libopencm3project\%oled\%*
+rm awesomesauce.*
+v api.c
+v api.h
+v api-asm.h
+cd my-common-code/
+ll my-common-code/
+cat spi.c
+cd ../demo
+tree|grep libopencm3
+tree|grep cm3
+ll|grep cm3
+r
+rm ~/.cache/SpaceVim/swap//%home%leo%demo%stm32_demo%libopencm3project%oled%my-project.c.swp
+ps -Syu
+print
+which vim
+cat ~/.SpaceVim.d/init.toml
+sudo mount //192.168.3.1/hhd /mnt/x2
+sudo mount leo@//192.168.3.1/hhd /mnt/x2
+history |grep mnt
+history |grep mount
+git clone https://github.com/LMAX-Exchange/disruptor.git
+vlc Parasyte.The.Grey.S01E01.2024.2160p.NF.WEB-DL.DDP5.1.Atmos.HDR.H.265-LelveTV.mkv
+nvtop
+nvlc Parasyte.The.Grey.S01E02.2024.2160p.NF.WEB-DL.DDP5.1.Atmos.HDR.H.265-LelveTV.mkv
+cd 【高清剧集网发布\ www.DDHDTV.com】寄生兽：灰色部队\[全6集\]\[简繁英字幕\].Parasyte.The.Grey.S01.2024.2160p.NF.WEB-DL.DDP5.1.Atmos.HDR.H.265-LelveTV/
+cd /mnt/x2
+nvtopo
+pm -S nvtop
+mpv Parasyte.The.Grey.S01E01.2024.2160p.NF.WEB-DL.DDP5.1.Atmos.HDR.H.265-LelveTV.mkv
+pm -S mpv
+pkill vlc
+ll /mnt/x2
+sudo mount //192.168.1.100/share /mnt/x2
+sudo mkdir /mnt/x2
+mkdir /mnt/x2
+mount.cifs
+pkill pulseaudio ; pulseaudio &
+pkill pulseaudio and pulseaudio
+pkill pulseaudio and pulseaudio &
+pkill pulseaudio && pulseaudio &
+cd meilisearch/
+ls
+xrandr --query
+
+xrandr
+pulseaudio &
+pkill pulseaudio
+lspci |grep VGA
+lspci -v -s `lspci | awk '/VGA/{print $1}'`
+dbus-daemon
+rime
+pm -S  fcitx5-chinese-addons  fcitx5-rime
+pm -h wildcards-globbing
+pm -Q %wubi%
+pm -Q '%wubi%'
+pm -Q '.*wubi.*'
+pm -Q '*wubi*'
+pm -Q *wubi*
+pm -Q rime
+pm -Q wubi
+pm -h
+pm
+pm -S fcitx5-im
+v hyprland.conf
+cd .config/hypr/
+cat ~/.config/hypr/
+history |grep aud
+history|grep pause
+scp ~/Downloads/model.safetensors root@192.168.1.99:/root/model
+ping 192.168.1.99
+ping 192.168.1.13
+v ~/.ssh/known_hosts
+ssh root@192.168.1.13
+cd llama.cpp/
+git clone https://github.com/ggerganov/llama.cpp.git
+cd project/vllm
+cd transformers/
+git clone https://github.com/huggingface/transformers
+cd sglang/
+git clone https://github.com/sgl-project/sglang.git
+cd vllm
+git clone https://github.com/vllm-project/vllm.git
+git clone git@gitee.com:mirrors/vllm.git
+iperf3 -c 192.168.1.100
+ssh leo@192.168.1.100
+iperf3 -c 192.168.1.100 -p 8888
+sudo ip link set dev wlp2s0 down
+ip link set dev wlp2s0 down
+man wget
+wget https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/kubuntu/releases/23.10/release/kubuntu-23.10-desktop-amd64.iso
+pm -S iperf3
+pip install -U 'transformers>=4.38.0'
+pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/simple
+pip install -U transformers
+pip install -U transformers>=4.38.0
+pip install --upgrade pip
+pip install translaters
+python -m venv .
+cd model
+mkdir model
+pip --version
+pm -S pip
+v ~/doc/stm32.org
+v ~/doc/arch_record.txt
+make openocd
+telnet  localhost  4444
+pm -S  inetutils
+pm -Ss telnet
+pm -S telnet
+cd demo/stm32_demo/libopencm3project/
+gdb awesomesauce.elf
+gdb
+history|grep gdb
+openocd -c "gdb_port 5000" -f  oocd.cfg.guochan
+cd dnsguide/
+git clone https://github.com/EmilHernvall/dnsguide.git
+cd Vulkan/
+cd project/amlogic-s9xxx-armbian/
+rm -rf Armbian_24.2.0-trunk_6.6.15.img.gz
+cd ~/Downloads/
+history|grep rebuild
+cd amlogic-s9xxx-armbian/
+docker run --rm -it --privileged -v $(pwd):/root -w /root ubuntu:armbian_build bash
+docker image list
+docker commit 26791201d4ec ubuntu:armbian_build
+docker inspect 26791201d4ec|grep FS
+docker inspect 26791201d4ec|grep layer
+docker inspect 26791201d4ec|grep lay
+docker inspect 26791201d4ec|grep Layer
+docker inspect 26791201d4ec|grep sha
+docker inspect 26791201d4ec|less
+docker inspect 26791201d4ec
+docker commit --help
+docker ps -a
+docker run --rm -it --privileged -v $(pwd):/root -w /root ubuntu bash
+docker run --rm -it --privileged -v $(pwd):/mnt -w /mnt ubuntu bash
+docker run --rm -it --privileged -v $(pwd):/ -w / ubuntu bash
+sudo docker run --rm -it --privileged -v $(pwd):~ -w ~ ubuntu bash
+docker run --rm -it --privileged -v $(pwd):~ -w ~ ubuntu bash
+sudo docker pull ubuntu
+docker pull xc16s9iy.mirror.aliyuncs.com/ubuntu
+docker pull cr.console.aliyun.com/ubuntu
+docker pull github.com/ustclug/mirrorrequest/ubuntu
+docker pull googlecontainersmirrors/ubuntu
+docker pull gcr.io/ubuntu
+docker pull docker.io/ubuntu
+docker pull hub-mirror.c.163.com/ubuntu
+docker pull registry.docker-cn.com/ubuntu
+docker pull docker.mirrors.ustc.edu.cn/ubuntu
+docker pull --help
+docker pull --registry-mirror=docker.mirrors.ustc.edu.cn/ubuntu
+docker pull --registry-mirror=docker.mirrors.ustc.edu.cn ubuntu
+docker pull --registry=docker.mirrors.ustc.edu.cn ubuntu
+docker pull --registry=docker.mirrors.ustc.edu.cn/ubuntu
+docker info|grep Mirrors -A 10
+sudo mv /etc/docker/daemon.json /etc/docker/daemon.json.bk
+ps aux |grep pull
+docker pull debian
+docker pull registry.cn-hangzhou.aliyuncs.com/ubuntu
+docker pull registry.cn-hangzhou.aliyuncs.com/google_containers/ubuntu
+history|grep docker |grep privi
+history|grep docker |grep p
+docker info|grep Mirrors
+docker info
+systemctl cat docker|grep regis
+systemctl cat docker|grep mirror
+systemctl cat docker
+systemctl cat docker|grep registry
+docker search debian
+docker pull debian:latest
+docker run --help|grep '\-r'
+docker run --help|grep '\-m'
+docker --help|grep '\-m'
+docker --help|grep '\-rm'
+docker --help|grep '\-r'
+docker --help
+sudo ./rebuild -b rk3399 -k 6.6.12 -a true
+sudo ./rebuild -b ZYSJ -k 6.6.12 -a true
+v rebuild
+cat rebuild|grep Miss
+cat rebuild
+grep KERNEL_TAGS -r .
+cat ./build-armbian/armbian-files/common-files/etc/model_database.conf
+find . -name model_database.conf
+mkdir -p build/output/images
+pm -S acl aptly aria2 bc binfmt-support bison btrfs-progs build-essential busybox ca-certificates ccache clang coreutils cpio crossbuild-essential-arm64 cryptsetup curl debian-archive-keyring debian-keyring debootstrap device-tree-compiler dialog dirmngr distcc dosfstools dwarves f2fs-tools fakeroot flex gawk gcc-aarch64-linux-gnu gcc-arm-linux-gnueabi gdisk git gpg gzip imagemagick jq kmod lib32ncurses-dev lib32stdc++6 libbison-dev libc6-dev-armhf-cross libc6-i386 libcrypto++-dev libelf-dev libfdt-dev libfile-fcntllock-perl libfl-dev libfuse-dev liblz4-tool libncurses-dev libncurses5 libncurses5-dev libncursesw5-dev libpython2.7-dev libssl-dev libusb-1.0-0-dev linux-base lld llvm locales lz4 lzma lzop mtools ncurses-base ncurses-term nfs-kernel-server ntpdate p7zip p7zip-full parallel parted patchutils pigz pixz pkg-config pv python2 python3 python3-dev python3-distutils python3-setuptools qemu-user-static rename rsync swig tar u-boot-tools udev unzip uuid uuid-dev uuid-runtime vim wget whiptail xsltproc xz-utils zip zlib1g-dev zstd
+cat compile-kernel/tools/script/ubuntu2204-build-armbian-depends
+ll|grep doc
+cd project/meilisearch/
+redis-cli -h 192.168.1.100 -p 6379
+redis-cli -h 192.168.1.100 -p 6379 -a 0090cyl
+redis-cli --help
+nc -v 192.168.1.100 5432
+sudo iptables -A INPUT -p tcp --dport 5432 --jump ACCEPT
+sudo systemctl start redis
+sudo systemctl enable redis
+nc 192.168.1.100 5432
+ping 192.168.1.100
+nc 192.168.1.100:5432
+pm -S netcat
+pm -S dbeaver
+ssh-keygen
+ssh leo@192.168.1.21
+ssh leo@192.168.1.13
+ssh leo@192.168.1.12
+ssh leo@192.168.1.11
+ssh leo@192.168.1.10
+ssh leo@192.168.1.8
+ssh leo@192.168.1.7
+ssh leo@192.168.1.6
+ssh leo@192.168.1.5
+ssh leo@192.168.1.4
+ssh leo@192.168.1.3
+ssh leo@192.168.1.2
+ping 192.168.1.2
+ip neigh
+ssh leo@192.168.1.20
+ping 192.168.1.3 -I enp3s0f0
+ping 192.168.1.17
+git config
+cd project/vyos-build/
+docker run --rm -it --privileged -v $(pwd):/vyos -w /vyos vyos/vyos-build:current bash
+cd vyos-build/
+man docker
+docker pull vyos/vyos-build:current
+sudo systemctl start docker
+sudo systemctl enable docker
+sudo systemctl stop docker.socket
+systemctl stop docker.socket
+sudo systemctl stop docker
+sudo systemctl disable docker
+newgrp docker
+sudo gpasswd -a leo docker
+sudo groupadd docker
+sudo docker ps
+sudo docker info
+sudo systemctl status docker.service
+sudo mkdir /etc/docker
+ssh root@192.168.1.17
+sudo journalctl -xeu docker.service
+sudo systemctl start docker.service
+sudo tail -f system.journal
+tail -f system.journal
+cd 7a39c588de1e41df96ca1070a97056af/
+cd journal/
+tree|grep contain
+tree|grep docker
+cd log
+cd /var
+sudo touch /run/containerd/containerd.sock
+touch /run/containerd/containerd.sock
+cat /run/containerd/containerd.sock
+ping www.baidu.com
+ip address show enp3s0f0
+ip address show
+ip link
+ip link show
+ping
+systemctl status docker.service
+pm -Rs docker
+man cargo build
+man cargo
+journalctl -xeu docker.service
+sudo rm /run/containerd/containerd.sock
+rm /run/containerd/containerd.sock
+file /run/containerd/containerd.sock
+getenforce
+v /usr/lib/systemd/system/docker.service
+cat /usr/lib/systemd/system/docker.service
+sudo rm -rf /etc/docker/
+pm -S ca-certificates curl gnupg
+cargo rund project/
+paru -S logseq
+git clone https://github.com/meilisearch/meilisearch.git
+git cleon https://github.com/meilisearch/meilisearch.git
+z
+paru -Ss edge
+paru -S edge
+omf install fzf
+omf l
+omf
+ip neighbour
+lsof -s
+lsof -h
+lsof
+pm -S lsof
+ss -pl
+ss -l
+ss
+ss -s
+ip rule
+ip route
+ip address
+paru
+host baidu.com
+git clone https://gitee.com/mirrors/fish-shell.git
+git clone https://github.com/ophub/amlogic-s9xxx-armbian
+cd p
+git clone https://github.com/fish-shell/fish-shell
+hyprshade off flame
+hyprshade on flame
+v ./.config/hypr/shaders/flame.glsl
+cp /usr/share/hyprshade/shaders/vibrance.glsl ~/.config/hypr/shaders/flame.glsl
+v /usr/share/hyprshade/shaders/vibrance.glsl
+hyprshade on vibrance
+hyprshade on blue-light-filter
+cat /usr/share/hyprshade/shaders/vibrance.glsl
+cat /usr/share/hyprshade/shaders/blue-light-filter.glsl
+hyprshade on fla
+ps aux |grep hyprshade
+hyprshade off blue-light-filter
+mv flame.glsl ~/.config/hypr/shaders/
+v flame.glsl
+mkdir ~/.config/hypr/shaders
+paru -S hyprshade
+sudo pacman -S --needed base-devel
+git clone https://aur.archlinux.org/paru.git
+cd paru
+makepkg -si
+find / -name paru 2>/dev/null
+pm -S hyprshade
+miniterm
+pm -Ss serial|grep python
+pm -Ss serial
+pm -Ss python-serial
+pm -Ss python3-serial
+sudo minicom -b 1500000 -D /dev/ttyUSB0
+sudo minicom -b 150000 -D /dev/ttyUSB0
+sudo minicom -s
+man minicom
+sudo minicom
+echo $DISPLAY
+echo $display
+man fish
+if "$DISPLAY"
+echo "a"
+else
+echo "b"
+end
+if [ -z "$DISPLAY"]
+echo "a"
+else
+echo "b"
+end
+echo $XDG_VINR
+hyprctl
+ll /tmp
+cat /tmp
+sudo mv tty.conf override.conf
+mv tty.conf override.conf
+which agetty
+sudo nvim tty.conf
+cd getty@tty1.service.d/
+sudo mkdir getty@tty1.service.d
+mkdir getty@tty1.service.d
+cd system/
+c dsystem
+cd systemd/
+cat 99-sysctl.conf
+cd /etc/sysctl.d/
+sudo nvim /etc/systemd/logind.conf
+who
+sudo rm -rf /etc/docker
+ps aux |grep docker
+sudo docker pull vyos/vyos-build:current
+sudo systemctl reload docker
+mkdir /etc/docker
+git switch VyOS 1.4
+git clone https://gitee.com/mirrors/vyos-build.git
+cargo install --git https://github.com/typst/typst --locked typst-cli
+rust
+ping k8s.gcr.io
+pm -Ss logseq
+ip
+pm -Ss mininet
+pm -S mininet
+sudo mount /dev/sdc2 /mnt
+sudo mount /dev/sdc1 /mnt
+pm -S ventory
+sudo fdisk /dev/sdb
+fdisk /dev/sdb
+v CMakeLists.txt
+cd ../
+v ../../examples/gears/gears.cpp
+./gears
+./dynamicrendering
+./triangle
+./radialblur
+./raytracingbasic
+./rayquery
+./displacement
+./computecloth
+./bloom
+./vertexattributes
+cd build/bin
+cd ex
+cd bin
+cd build
+build/main
+make -C build
+cmake -S . -B ./build
+cd ~/project/vulkan_tutorial/
+make -j8 -C build
+mkdir build
+git submodule update
+git submodule init
+git clone --recursive https://github.com/SaschaWillems/Vulkan.git
+git clone git clone --recursive https://github.com/SaschaWillems/Vulkan.git
+git
+v build/Makefile
+rm Makefile
+cp ~/Downloads/04_logical_device.cpp ./main.cpp
+v glfw.cpp
+rm -rf dep
+ll dep/glad/
+ll dep/
+cp ~/project/glfw/deps/glad ./dep/ -r
+cp ~/project/glfw/deps/glad ./dep/
+mkdir dep
+cp ~/project/glfw/deps/glad ./dep/glad -r
+cd glfw/
+rm main.cpp.bak
+rm main.cpp
+rm README.adoc
+rm mvnw.cmd
+rm mvnw
+cat main.cpp.bak
+rm -rf src
+rm -rf starter.zip
+unzip starter.zip
+cp ~/Downloads/starter.zip .
+./build/test
+v test.cpp
+v ~/project/glfw/examples/CMakeLists.txt
+cat CMakeLists.txt
+make -d build
+mv Cmakelist.txt CMakeLists.txt
+v Cmakelist.txt
+make GlfwTest
+makke GlfwTest
+make GLFWTest
+cd vulkan_tutorial/
+sudo make -j8 && sudo make install
+sudo make -j8 && make install
+make -j8 && make install
+cmake -S . -B ./build -D GLFW_USE_WAYLAND=1
+history |grep cmake
+make test
+v main.cpp
+redis-cli -h 192.168.1.3 -p 30036
+redis-cli
+pm -S redis
+pm -Ss redis
+pm -S redis-cli
+v vps.txt
+cp ./vps.txt ~
+kitty --help
+kitty
+kitty -D /etc
+which kitty
+pm -S gvfs-smb
+pm -S gvfs
+cat ~/.config/hypr/hyprland.conf |grep fileManager
+cat ~/.config/hypr/hyprland.conf |grep main|grep E
+cat ~/.config/hypr/hyprland.conf |grep main
+st-flash write base.bin 0x8000000
+v demo/stm32_demo/libopencm3project/oled/
+cd ~/demo/stm32_demo/
+cp stm32vl-discovery/spi/spi.c ~/demo/stm32_demo/libopencm3project/oled/spi.c
+cp ./lisa-m-2/spi/spi.c ~/demo/stm32_demo/libopencm3project/oled/spi.c
+v ./lisa-m-2/spi/spi.c
+v my-project.c
+v my-project..c
+v stm32vl-discovery/spi/spi.c
+find . -name spi.c
+tree|grep spi
+cd stm32/f1
+v spi_common_all.h
+cd common/
+v spi.h
+include/libopencm3/stm32/f1/
+grep spi -r .
+cd demo/stm32_demo/
+pm -Ss pyprland
+pm -S pyprland
+pm -Ss ctags
+pm -Ss exuberant-ctags
+pm -S exuberant-ctags
+pm -S python-pygments
+pm -Ss pygments
+pm -S pygments
+pm -S global
+nvim -t clock_setup
+cat tags
+nvim -t "spi"
+nvim -t "tag"
+ctags -R *
+pm -S python-flake8-isort
+pm -Ss isort
+pm -Ss isork
+pm -S isort
+pm -S flake8
+pm -Ss flake
+pm -S python-flake8
+pm python-flake8
+sudo pip install --user flake8
+sudo pip install flake8
+pip install flake8
+v oled.h
+mv demo oled
+cd demo/
+ctags -R
+pm -S ctags
+pm -S clangd
+ctags
+v  .project_alt.json
+pm -S clang
+pm -Ss clang
+pm -S libclang
+grep spi -r .|grep f1
+grep spi -r .|grep f1|grep lcd
+grep spi -r .|grep f1|grep oled
+mv demo libopencm3project
+mv my-project demo
+cd my-project/
+mv libopencm3-template demo
+mv libopencm3-template ../
+cd libopencm3-template/
+ps aux|grep hypr
+v /home/leo/.local/share/omf/init.fish
+v ./.config/fish/conf.d/omf.fish
+[116;9u
+cargo install hyprscratch
+pm -S hyprscratch
+pm -S cargo rust
+./dropdown.sh
+pm -S jq
+v dropdown.sh
+chmod +x dropdown.sh
+pm -S kitty-dropdown
+hyprctl clients -j
+hyprctl clients
+cd libopencm3/libopencm3-template/my-project/
+arm-none-eabi-addr2line
+sudo nvim /usr/share/openocd/scripts/target/stm32f1xfk.cfg
+sudo cp /usr/share/openocd/scripts/target/stm32f1x.cfg /usr/share/openocd/scripts/target/stm32f1xfk.cfg
+sudo v /usr/share/openocd/scripts/target/stm32f1x.cfg
+sudo find / -name stm32f1x.cfg
+cp oocd.cfg oocd.cfg.guochan
+ps aux|grep open
+cd ~/demo/stm32_demo/libopencm3/libopencm3-template/
+cp fancyblink.c ~/demo/stm32_demo/libopencm3/libopencm3-template/my-project/my-project.c
+v fancyblink.c
+cd mb525/fancyblink/
+v ../libopencm3/include/libopencm3/stm32/l1/gpio.h
+mae
+grep GPIO_PUPD_NONE -r .
+cd libopencm3/libopencm3-template/
+cd ../demo/stm32_demo/
+./rkdeveloptool rd 2
+./rkdeveloptool rd 1
+./rkdeveloptool ld
+./rkdeveloptool rd 3
+./rkdeveloptool
+ll|grep update
+ll|grep update_tool
+cd project/rkdeveloptool/
+mv rkdeveloptool project/rkdeveloptool
+rm rkdeveloptool/ project/
+make -j8
+./configure
+autoreconf -i
+autoreconf
+pm -S libusb-devel
+pm -S libusb-devlopment
+pm -S libusb-dev
+pm -S libusb
+pm -Ss usb|grep libusb-dev
+pm -Ss usb|grep libusb
+pm -Ss usb|grep dev -C 2
+pm -Ss usb|grep dev
+pm -Ss usb|grep dep
+pm -Ss usb
+pm -S libudev-dev
+cd build/
+cd rkdeveloptool/
+git clone https://github.com/rockchip-linux/rkdeveloptool.git
+pm -Syy
+vkcube
+pm -Rs deepin-camera motion gphoto2
+pm -Rs jackd deepin-camera motion gphoto2
+pm -Rs jack deepin-camera motion gphoto2
+history |grep 'pm -S'
+deepin-camera
+jackd start
+jackd
+jack
+pm -S jack
+man motion
+pm -S deepin-camera
+pm -Ss video camera
+motion
+pm -S motion
+pm -Ss tv
+pm -Ss xaw
+gphoto2 pm -Ss xaw
+gphoto2 --auto-detect
+gphoto2
+pm -S gphoto2
+pm -Ss gphoto2
+pm -Ss camera
+pm -S xawtv
+xawtv
+pm -Ss xawtv
+vlc v4l2://:input-slave=alsa://:v4l-vdev="/dev/video3"
+vlc v4l2://:input-slave=alsa://:v4l-vdev="/dev/video2"
+vlc v4l2://:input-slave=alsa://:v4l-vdev="/dev/video1"
+sudo vlc v4l2://:input-slave=alsa://:v4l-vdev="/dev/video2"
+vlc v4l2://:input-slave=alsa://:v4l-vdev="/dev/video0"
+v4l2-ctl --list-device
+pm -S v4l-utils
+pm -S v4l2-utils
+pm -S v4l2-ctl
+vlc
+cd my-
+pm -S arm-none-eabi-gdb
+pm -S gdb
+ll bin
+cd libopencm3-template/my-project/
+cat ./tests/gadget-zero/openocd.stm32f103-generic.cfg
+cat openocd.stm32f103-generic.cfg
+find . -name openocd.stm32f103-generic.cfg
+tree|grep cfg
+pm -S openocd
+grep OOCD -r .
+grep 3_DIR= -r .
+grep 3_DIR -r .
+v Makefile.include
+cd obldc/led/
+cd stm32/f1/
+c examples/
+git clone  https://gitcode.com/libopencm3/libopencm3-examples.git
+git submodule  https://gitcode.com/libopencm3/libopencm3-examples.git
+git submodule clone  https://gitcode.com/libopencm3/libopencm3-examples.git
+tree|grep stm
+tree|grep board
+st-info --probe
+make -j8 -C libopencm3
+make -C libopencm3
+git clone --recurse-submodules https://github.com/libopencm3/libopencm3-template.git
+mv ../../project/libopencm3/ .
+st-flash erase
+st-flash ease
+st-flash read 0x8000000
+st-flash rad 0x8000000
+st-flash
+st-info --version
+st-info
+git clone https://github.com/libopencm3/libopencm3.git
+git clone https://github.com/eclipse-vertx/vert.x.git
+kill -9 12052
+ps aux |grep idea|less
+pkill idea
+curl --http2 localhost:8888 -v
+
+curl --http2 localhost:8888 -v
+curl --http2 localhost:8888
+curl --version|grep HTTP2
+curl --version|grep http2
+curl --version
+curl
+http --help|grep http2
+http --help
+http
+http localhost:8888
+mvn exec:java
+git clone https://github.com/aesteve/vertx-sse.git
+cd ../../project/
+mvn package
+pm -S maven
+cd demo/vertx_demo/
+cd ../demo/vertx_demo/
+cp starter.zip ../demo/vertx_demo/
+mkdir ../demo/vertx_demo
+rm -r src
+rm pom.xml
+rm mvnw*
+pm -S unzip
+cp ~/Downloads/starter.zip
+npm
+pm -S nodejs npm
+pm -S nodejs
+pm -Ss terminalizer
+pm -S terminalizer
+http -f GET 127.0.0.1:8080/sse/flux/words
+ss -tulpn|grep 12829
+ss -tulpn
+ss |grep 12829
+ps aux |grep Sse
+http -f GET 127.0.0.1/sse/flux/words
+kill -9 9797
+ps aux |grep idea.sh
+ps aux |grep idea
+git clone https://github.com/aliakh/demo-spring-sse.git
+mkdir demo
+git clone https://gitee.com/sofastack/sofa-boot.git
+git clone https://github.com/spring-projects/spring-boot.git
+git clone https://github.com/torvalds/linux.git
+git clone https://github.com/vert-x3/vertx-examples.git
+http -f POST Ubuntu18.2daygeek.com hello='World'
+http GET httpie.org
+pm -S httpie
+rm -r git
+git init
+cd git
+mkdir git
+v ~/.config/fish/functions/fish_prompt.fish
+pm -S bind-utils
+omf install kawasaki
+hostname
+pm -S haskell-hostname
+pm -Ss hostname
+pm -Ss https://github.com/vert-x3/vertx-examples.git
+hostnamectl
+omf install ays
+omf theme easy-eel
+omf theme
+fish omf.fish
+rm -rf ./.local/share/omf
+v ~/project/pi/record.txt
+cat ~/project/pi/record.txt
+sudo cp /tmp/zImage /mnt
+sudo cp /tmp/sun8i-h3-orangepi-pc.dtb /mnt
+cp /tmp/sun8i-h3-orangepi-pc.dtb /mnt
+sudo mkfs.fat /dev/sdb1
+pm -S dosfstools
+pm -Ss fat32
+pm -S fat32
+pm -S mkfs.fat32
+pm -S mkfs.fat
+sudo mkfs.fat32 /dev/sdb1
+cp /mnt/* /tmp/
+sudo rm /usr/share/hyprland/wall_2K.png
+sudo cp samsung.png /usr/share/hyprland/wall_2K.png
+convert samsung-galaxy-3840x2160-14231.jpg samsung.png
+man convert
+sudo convert wall_2K.jpg wall_2K.png
+convert wall_2K.jpg wall_2K.png
+pm -S imagemagick
+pm -S mogrify
+pm -S convert
+convert_hd
+sudo mv wall_2K.png wall_2K.jpg
+cd /usr/share/hyprland/
+sudo cp ~/.config/hypr/wallpaper/dogs.jpg /usr/share/hyprland/wall_2K.png
+sudo mv /usr/share/hyprland/wall_2K.png /usr/share/hyprland/wall_2K.png.bak
+sudo fzf
+pm -S fzf
+cd /
+grep _GLFW_WAYLAND -r .
+grep USE_WAYLAND -r .
+cd glfw
+pm -S btop
+sudo fdisk -l
+sudofdisk -l
+fdisk -l
+ll /dev|grep blk
+pm -S vlc
+v project/glfw/
+v project/pi/record.txt
+mkimage
+cat record.txt
+v record.txt
+cd ../../pi
+find . -name modules
+cd ~/project/linux/linux-6.7.2/
+make -j8 ARCH=arm CROSS_COMPILE=arm-none-eabi- modules_install
+sudo cd ~/project/linux/linux-6.7.2/
+sudo chmod 755 /mnt
+sudo chown root:root /mnt
+chown root:root /mnt
+sudo tar xfvp armhf-rootfs-ubuntu-focal.tar -C /mnt
+cd ~/project/pi/ubuntu-20.04.6-minimal-armhf-2023-08-22/
+sudo rm -rf ./*
+sudo mv ubuntu-20.04.6-minimal-armhf-2023-08-22/* .
+sudo cp ubuntu-20.04.6-minimal-armhf-2023-08-22/* .
+cp ubuntu-20.04.6-minimal-armhf-2023-08-22/* .
+ll project/linux/linux-6.7.2/arch/arm/boot/dts/allwinner|grep pc
+ll project/linux/linux-6.7.2/arch/arm/boot/dts/allwinner
+cd ../../pi/
+ll arch/arm/boot/dts/allwinner/|grep pc
+ll arch/arm/boot/dts/allwinner/
+cd linux/linux-6.7.2/
+history|grep sun
+v user_password.list
+v ubuntu-20.04.6-minimal-armhf-2023-08-22/image-builder.project
+ll ubuntu-20.04.6-minimal-armhf-2023-08-22
+cd project/pi
+ll /mnt
+sudo tar xfvp ../../pi/ubuntu-20.04.6-minimal-armhf-2023-08-22.tar.xz -C /mnt
+sudo cp -v arch/arm/boot/dts/allwinner/sun8i-h3-orangepi-pc.dtb /mnt
+find . -name  sun8i-h3-orangepi-pc.dtb
+make -j8 ARCH=arm CROSS_COMPILE=arm-none-eabi- modules allwinner/sun8i-h3-orangepi-pc.dtb
+make -j8 ARCH=arm CROSS_COMPILE=arm-none-eabi- modules allwinnersun8i-h3-orangepi-pc.dtb
+find . -name  sun8i-h3-orangepi-pc
+tree arch/arm/boot/dts |grep orangepi
+ll arch/arm/boot/dts/
+ll arch/arm/boot/dts/|grep orangepi
+make -j8 ARCH=arm CROSS_COMPILE=arm-none-eabi- modules sun8i-h3-orangepi-pc.dtb
+grep  sun8i-h3-orangepi-pc -r .
+sudo cp -v arch/arm/boot/zImage /mnt
+tar xf ubuntu-20.04.6-minimal-armhf-2023-08-22.tar.xz
+wget https://rcn-ee.com/rootfs/eewiki/minfs/ubuntu-20.04.6-minimal-armhf-2023-08-22.tar.xz
+ll kernel/
+make -j8 ARCH=arm CROSS_COMPILE=arm-none-eabi- zImage dtbs
+make ARCH=arm CROSS_COMPILE=arm-none-eabi- menuconfig
+make ARCH=arm CROSS_COMPILE=arm-none-eabi- sunxi_defconfig
+cd linux-6.7.2/
+cd ../linux/
+sudo dd if=u-boot-sunxi-with-spl.bin of=/dev/sdb bs=8k seek=1
+cd u-boot/
+sudo dd if=u-boot-sunxi-with-spl.bin of=/dev/sdb bs=1024 seek=8
+make -j8 ARCH=arm CROSS_COMPILE=arm-none-eabi-
+pm -S swig
+make ARCH=arm CROSS_COMPILE=arm-none-eabi- orangepi_pc_defconfig
+make ARCH=arm CROSS_COMPILE=arm-none-eabi- orangepi_pc_defconfig -j 8
+tree|grep orange|grep pc
+arm-none-eabi-
+cd ../u-boot/
+wget -c releases.linaro.org/components/toolchain/binaries/7.2-2017.11/arm-linux-gnueabihf/gcc-linaro-7.2.1-2017.11-x86_64_arm-linux-gnueabihf.tar.xz
+mv gcc-linaro-7.2.1-2017.11-x86_64_arm-linux-gnueabihf.tar.xz gcc-linaro-7.2.1-2017.11-x86_64_arm-linux-gnueabihf.tar.xz.back
+tar -zxvf gcc-linaro-7.2.1-2017.11-x86_64_arm-linux-gnueabihf.tar.xz
+tar zxvf gcc-linaro-7.2.1-2017.11-x86_64_arm-linux-gnueabihf.tar.xz
+tar xvf gcc-linaro-7.2.1-2017.11-x86_64_arm-linux-gnueabihf.tar.xz
+pm -S pixz
+pm -S lz4
+cd ../pi
+tree|grep '*.\bin'
+tree|grep \.bin
+tree|grep .bin
+tree|grep bin
+cd stlink/
+make orangepi_pc_defconfig -j 8
+tree|grep orangepi|grep pc
+tree|grep orangepi
+tar xvf linux-6.7.2.tar.xz
+sudo mkfs.ext4 /dev/sdb2
+sudo mkfs.ext3 /dev/sdb1
+fdis -l
+df
+sudo parted /dev/sdb
+sudo parted -s /dev/sdb
+sudo unmount /mnt
+ll /dev|grep -v tty
+ll /dev|grep
+wget https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.7.2.tar.xz
+mkdir linux
+git clone https://gitee.com/mirrors/u-boot.git
+pm -S wget
+mkdir project/pi
+free
+top
+minicom
+cd project/glfw/
+./boing
+v gears.c
+./heightmap
+./wave
+ps aux |grep offscreen
+./offscreen
+cd ../glfw/
+make test|less
+cd project/vulkan_tutorial/
+ldconfig -p|grep glfw
+cd ../vulkan_tutorial/
+make -j 8
+sudo hwinfo --cpu
+pm -S extra-cmake-modules
+pm -S doxygen
+cmake --version
+pm -S cmake
+git clone https://gitee.com/devpark/glfw.git
+ldconfig -p|grep wayland
+ldconfig -p
+pm -Ss libxkb
+pm -Ss libwayland
+pm -S glfw-wayland
+cd ../hyprland/
+pm -S wayland-devel
+pm -S libwayland-devel
+pm -S libwayland-dev
+ssh leo@192.168.6.14
+scp vulkan_tutorial/* leo@192.168.6.14:~/
+scp vulkan_tutorial leo@192.168.6.14:~/
+scp ~/project/vulkan_tutorial/VulkanTest leo@192.168.6.14:~/
+pm -S thunar
+thunar
+ssh leo@192.168.6.20
+scp VulkanTest leo@192.168.6.20:~/
+vulkaninfo|less
+vulkaninfo
+sudo find /usr/lib -name gl.h
+find /usr/lib -name gl.h
+tree /usr/lib/|grep gl.h
+tree /usr/lib/|grep glad
+pm -S glad
+pm -Rs glad
+tree /usr/lib/
+./VulkanTest
+mv ~/Downloads/00_base_code.cpp main.cpp
+mv main.cpp main.cpp.bak
+history |grep '\-S'
+history |grep '-S'
+pm -S shaderc
+pm -Ss glsl
+pm -S glsl
+pm -S glslc
+make -j 4
+pm -S arm-none-eabi-newlib
+pm -S arm-none-eabi-gcc
+git clone https://gitee.com/iosetting/libopencm3.git
+ll /dev|grep st
+pm -S stlink
+pm -Ss stlink
+pm -S stlink-tools
+git clone https://gitee.com/mcuxmx/stlink.git
+sudo find / -name hyprland
+find / -name hyprland
+find . -name hyprland
+cd hyprland/
+git clone https://gitee.com/mirrors/hyprland.git
+find / -name *.jpg
+v ~/.config/kitty/kitty.conf
+pm -S alacritty
+cp dogs-surrealism-5120x2880-14395.jpg ~/.config/hypr/wallpaper/dogs.jpg
+ps aux |grep hypr
+mkdir ~/.config/waybar
+sudo systemctl --user disable pulseaudio
+sudo systemctl --user enable pulseaudio
+sudo mv /etc/systemd/pulseaudio.service /tmp/pu
+cat /etc/systemd/networkd.conf
+ll /etc/systemd/
+sudo systemctl --system enable --now pulseaudio.service
+sudo nvim /etc/systemd/pulseaudio.service
+sudo v /etc/systemd/pulseaudio.service
+sudo ln -s ~/.config/fish /root/.config/fish
+cd ~/
+sudo -u -s root
+chsh -s /bin/fish root
+ll /usr/bin/fish
+ll /bin/fish
+cat /etc/shells
+man chsh
+which fish
+v arch_record.txt
+ps aux |grep pulseaudio
+kill -9 852
+ps aux |less
+kill -9 593
+ps aux|less
+ps aux
+ps ef
+man ps
+ps -eo '%x'
+ps -eLf
+ps -e
+ps
+sudo pkill pulseaudio
+passwd
+ll /dev|grep S
+ll /dev|grep ST
+ll /dev |grep tty|grep ACM
+ll /dev |grep tty|grep AMC
+ll /dev |grep tty
+/usr/local/share/idea-IC-233.13135.103/bin/idea.sh
+path ./idea.sh
+path
+cd /usr/local/share/idea-IC-233.13135.103/
+sudo pkill kitty
+sudo kill -9 8919
+ps aux |grep lrf
+echo $XDG_CONFIG_HOME
+man wofi
+./idea.sh
+idea.sh
+bin
+idea
+sudo pkill minicom
+pkill minicom
+minicom -e
+pm -S minicom
+ll /dev/|grep USB
+sudo dmesg |grep ch34
+ll /dev/|grep tt|grep usb
+ll /dev/|grep tt
+ll /dev/|grep ttL
+ll /dev/|grep ttl
+ll /dev/|grep tty|grep usb
+ll /dev/
+ll /dev|grep ttl
+pulseaudio
+sudo systemctl enable --now pulseaudio.service
+speaker-test  -c 1
+q
+sudo systemctl enable pulseaudio
+alsamixer
+pavucontrol
+pm -S alsa-plugins pulseaudio-alsa
+pm -S pavucontrol
+amixer sset Master unmute
+amixer info
+amixer controls
+amixer -D
+amixer help
+sudo hwinfo --sound
+sudo hwinfo --short
+sudo hwinfo
+pkill waybar
+alsactl info
+alsactl
+pm -S alsa-utils
+pm -S alsactl
+sudo evtest /dev/input/event5
+sudo evtest /dev/input/event18
+sudo systemctl stop keyd
+pm -S calibre
+pm -Ss calibre
+pm -s calibre
+v ~/Downloads/00_base_code.cpp
+mv vulan_tutorial/ vulkan_tutorial
+cd vulan_tutorial/
+mkdir vulan_tutorial
+mkdir project
+pm -Rs amdvlk
+pm -S vulkan-radeon
+pm -S vulkan-icd-loader
+pm -S amdvlk
+vkube
+pm -S glm-devel
+pm -S vulkan-devel
+sudo systemctl start sddm
+sddm-greeter --test-mode --theme  /usr/share/sddm/themes/maldives
+sudo cp ~/.config/hypr/wallpaper/mountain.jpg /usr/share/sddm/themes/maldives/background.jpg
+cp ~/.config/hypr/wallpaper/mountain.jpg /usr/share/sddm/themes/maldives/background.jpg
+sudo mv /usr/share/sddm/themes/maldives/background.jpg /usr/share/sddm/themes/maldives/background.jpg.back
+mv /usr/share/sddm/themes/maldives/background.jpg /usr/share/sddm/themes/maldives/background.jpg.back
+cd /usr/share/sddm/themes/maldives/
+ll /usr/share/sddm/themes/maldives/
+ll /usr/share/sddm/themes/
+sddm-greeter --test-mode --theme  /usr/share/sddm/themes/elarun
+leo
+pm -S xcb
+sddm-greeter --test-mode --theme  /usr/share/sddm/themes/maya
+sddm-greeter --test-mode --theme /usr/share/sddm/themes/maya
+sddm-greeter --test-mode
+sudo nvim /etc/sddm.conf.d/10-wayland.conf
+v /etc/sddm.conf.d/10-wayland.conf
+ll /usr/share/wayland-sessions/
+H
+sudo ln -s ~/.config/hypr/hyprland.conf /var/lib/sddm/.config/hypr/
+sudo mkdir -p /var/lib/sddm/.config/hypr
+sudo mkdir -p /var/lib/sddm/.config
+mkdir -p /var/lib/sddm/.config
+which systemctl enable
+sudo mkdir /etc/sddm.conf.d/
+sudo systemctl enable sddm
+sudo systemctl enable sddmd
+pm -S sddm
+v doc/arch_record.txt
+rm Downloads/ideaIC-2023.3.2.tar.gz
+ll Downloads/
+rm install.sh
+cat install.sh
+rm -rf SauceCodeProNerdFont
+sudo keyd reload
+sudo systemctl enable keyd
+sudo keyd monitor
+sudo systemctl reload keyd
+sudo systemctl stop keyd.Service
+sudo nvim /etc/keyd/default.conf
+sudo neovim /etc/keyd/default.conf
+sudo systemctl enable keyd.service && sudo systemctl start keyd.service
+sudo systemclt enable keyd.service && sudo systemctl start keyd.service
+make && sudo make install
+cd keyd/
+git clone https://gitee.com/mirrors/keyd.git
+sudo chmod o+rwx .
+sudo chown o+rwx .
+cd /opt
+makepkg -si
+cd yay
+pm -S keyd
+sudo pacman -Qqd|sudo pacman -Rsu -
+sudo pacman -Qqd|pacman -Rsu -
+pacman -Qqd|pacman -Rsu -
+pacman -Qqd|pacman -Rsu
+pacman -Qqd|pacman -Rsu --print -
+pacman -Qqd
+pm -Ru gnome-control-center
+pm -S gnome-control-center
+pm -Ru
+man pacman
+pm -R gnome-control-center
+pm -d gnome-control-center
+pm -r gnome-control-center
+gnome-control-center
+v omf.fish
+evtest /dev/input/event18
+hwinfo --mouse
+sudo cat /dev/input/mouse3
+cat /dev/input/mouse3
+libinput cat /dev/input/mouse3
+sudo evtest /dev/input/mouse3
+history |grep input
+sudo evtest /dev/input/mouse2
+evtest /dev/input/mouse2
+evtest /dev/input/mouse1
+evtest /dev/input/event5
+showkey -s
+showkey
+pm -S evtest
+man showkey
+showkey  -s
+showkey  -s 28
+showkey 28 -s
+showkey 28
+hwinfo --keyboard
+showkey --scancodes
+pm -Ss wl|grep key
+pm -Ss wl-|grep key
+pm -Ss wl-
+pm -Ss clipman
+pm -S clipman
+pm -S wl-clipboard
+cat ~/.config/hypr/hyprland.conf |grep menu
+cat ~/.config/hypr/hyprland.conf |grep bind
+cat ~/.config/hypr/hyprland.conf |grep exe
+ps aux |grep firefox
+ll /usr/local/share/idea-IC-233.13135.103/bin
+curl https://raw.githubusercontent.com/oh-my-fish/oh-my-fish/master/bin/install | fish
+cd ~ ;curl https://raw.githubusercontent.com/oh-my-fish/oh-my-fish/master/bin/install > install.sh
+cat Install-Linux-tar.txt|less
+cat Install-Linux-tar.txt
+cd idea-IC-233.13135.103/
+java
+java -
+sudo tar xavf ~/Downloads/ideaIC-2023.3.2.tar.gz
+tar xavf ~/Downloads/ideaIC-2023.3.2.tar.gz
+cd share
+cd /usr/local/
+fc-list :lang=zh
+kitty list-fonts
+fc-cache -v
+cd /usr/share/fonts
+sudo cp ./msyh*.ttc /usr/share/fonts/
+ll|grep msyh
+ll|grep ms
+cd Windows/Fonts/
+find . -name msyh.ttc
+sudo mount /dev/sda4 /mnt
+pm -Sy ntfs-3g
+pm -Ss ntfs-3g
+pm -Ss ntfs
+pm -S ntfs
+fdisk
+hwinfo --mouse --short
+upower -d
+hwinfo --short --input
+hwinfo --short
+hwinfo --short|grep monitor
+hwinfo
+cat /proc/sys/kernel/sysrq
+sudo cat /proc/sysrq-trigger
+cat /proc/sysrq-trigger
+cd /boot
+grep SYSR /boot/ -r
+grep SYSRP /boot/ -r
+sudo nvim /etc/sysctl.d/99-sysctl.conf
+sudo v /etc/sysctl.d/99-sysctl.conf
+modprobe -l
+modprobe list
+modprobe
+sudo sysctl kernel.sysrq
+cd ~/.config/hypr/wallpaper/
+cat ~/.config/hypr/wallpaper/mountain.jpg
+pm -S waybar
+pm -S wayvar
+sudo hwclock
+hwclock
+date
+timedatectl
+hyprctl hyprpaper wallpaper ",~/.config/hypr/wallpaper/mountain.jpg"
+xrandr --output eDP-1 --mode 1920x1080
+sudo dmesg |grep -E drm
+sudo dmesg |grep -E dp
+dmesg |grep -E dp
+sudo ps aux|grep hypr
+sudo ps aux|grep Hypr
+sudo ps aux
+hwinfo --monitor
+man hwinfo
+pm -S hwinfo
+echo wallpaper=monitor,contain:~/.config/hypr/wallpaper/mountain.jpg > ~/.config/hypr/hyprpaper.conf
+ll ~/.config/hypr/wallpaper/mountain.jpg
+pm -S hyprpaper
+funcsave pm
+function pm
+sudo pacman $argv
+end
+yay
+wl-paste
+echo $WAYLAND_DISPLAY
+echo $XDG_SESSION_TYPE
+sudo pacman -Syu
+fc-match SourceCodePro
+fc-match SourceCodeVF
+kitty list-fonts|less
+fc-match SauceCodeProNF
+fc-match SauceCodePro
+fc-cache -v -f
+fc-match 'SourceCodePro'
+fc-match 'mono'
+fc-match 'SauceCodePro NF'
+fc-match 'SauceCodeProNerdFont'
+fc-list|grep Sauce
+fc-match 'SauceCodePro'
+fc-match 'Sauce Code Pro'
+fc-match 'Source Code Pro'
+fc-match 'Souce Code Pro'
+fc-match SouceCodePro
+ll TTF|wc -l
+fc-match Sauce
+cd adobe-source-code-pro/
+ll|less
+cd TTF
+fc-list|grep SourceCodePro
+fc-list|grep SauceCodePro
+fc-match Source Code Pro
+fc-match Source Code pro
+fc-match Sauce --all
+fc-match mono --all
+fc-match mono
+fc-match
+fc-list
+fc-match Nerd
+cp /usr/share/doc/kitty/kitty.conf ~/.config/kitty/
+v /usr/share/doc/kitty/kitty.conf
+fc-list|grep auce
+fc-cache .
+fc-list|less
+v ~/.config/kitty/kitty.config
+ll TTF
+fc-cache
+sudo mv ./*.ttf ./TTF/
+mv ./*.ttf ./TTF/
+sudo mv ./*.ttf /usr/share/fonts/
+mv ./*.ttf /usr/share/fonts/
+cd SauceCodeProNerdFont/
+git clone https://github.com/yangchuoxian/SauceCodeProNerdFont.git
+curl -sLf https://spacevim.org/install.sh |bash
+mv ./.config/hypr/screen_background_picture/ ./.config/hypr/wallpaper
+mv Downloads/mountain-3807667_1280.jpg .config/hypr/screen_background_picture/mountain.jpg
+mkdir .config/hypr/screen_background_picture/
+cat /sys/class/power_supply/BAT0/energy_full_design
+cat /sys/class/power_supply/BAT0/energy_now
+cat /sys/class/power_supply/BAT0/energy_full
+cat /sys/class/power_supply/BAT0/status
+cat /sys/class/power_supply/BAT0/capacity_level
+ls /sys/class/power_supply/BAT0/status
+ls /sys/class/power_supply/BAT0/
+ls /sys/class/power_supply/
+upower -i /org/freedesktop/UPower/devices/battery_BAT0|less
+upower -i /org/freedesktop/UPower/devices/battery_BAT0
+upower -e
+upower --monitor
+man upower
+upower
+sudo pacman -S upower
+cat /usr/local/share/fonts
+sudo chmod o+w yay
+chmod o+w yay
+man chmod
+sudo pacman -S man
+sudo pacman -S htop screenfetch tree
+sudo makepkg -si
+ls -a
+sudo pacman -S firefox
+sudo pacman -S yay
+sudo pacman -Syyu
+id leo
+sudo git clone https://aur.archlinux.org/yay.git
+sudo pacman -S base-devel git
+sudo pacman -S wofi
+export XDG_SESSION_TYPE=wayland
+sudo pacman -S xorg-xwayland
+nmcli device wifi connect HUAWEI password 12345678cyl
+sudo pacman -S nmcli
+cat ~/.hyprland/hyprlandCrashReport3686.txt
+cat ~/.hyprland/hyprlandCrashReport3526.txt
+sudo pacman -S turnar
+sudo pacman -S tunnuar
+sudo pacman -S tunnar
+sudo pacman -S dolphin
+export DISPLAY=:0
+kitty --debug-config
+export DISPLAY=:0.0
+sudo pacman -S glfw-x11
+sudo pacman -S qt5-wayland glfw-wayland
+sudo pacman -S xorg-xlsclients
+sudo pacman -S build-devel
+sudo pacman -S curl
+sudo pacman -S curl build-essiential
+sudo pacman -S curl build-essential
+sudo pacman -S git
+cat /tmp/hypr/03ebbe18ed8517ee22591eac82cd54322f42cb7d_1705751438/hyprland.log
+funcsave v
+function v
+nvim $argv
+end
+sudo pacman -S kitty
+sudo pacman -S hyprland
+pacman -S hyprland
+pacman -S hyprland-bin
+sudo timedatectl set-ntp on
+pm -S ntp
+pm -S npt
+pm -S nptdate
+history |grep nmcli
